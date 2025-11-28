@@ -1,0 +1,54 @@
+.menu-btn {
+    background: #ffe066;
+    border: 1px solid #bfa550;
+    border-radius: 20px;
+    font-weight: 600;
+    padding: 15px;
+}
+
+.menu-btn.active {
+    background: #ff7b00 !important;
+    color: white !important;
+}
+
+.product-box {
+    background: #ffe066;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.status-btn {
+    border-radius: 30px;
+    padding: 10px 40px;
+}
+.btn-container {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            padding: 40px;
+        }
+.btn-track {
+            background-color: #ff7a00;
+            color: #fff;
+            padding: 18px 40px;
+            font-size: 22px;
+            border: none;
+            border-radius: 40px;
+            cursor: pointer;
+        }
+         .btn-invoice {
+            background-color: #fff;
+            color: #000;
+            padding: 18px 40px;
+            font-size: 22px;
+            border: 2px solid #000;
+            border-radius: 40px;
+            cursor: pointer;
+        }
+         .btn-cancel {
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: #ff7a00;
+            font-size: 22px;
+        }

@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniture Category Page</title>
+    <link rel="stylesheet" href="Index.css">
+    <link rel="stylesheet" href="Categories.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-light py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="images/index_logo.jpg" alt="Logo" style="height:60px; width:auto;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto gap-4 fs-5 fw-semibold">
+                    <li class="nav-item"><a class="nav-link" href="Index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="Furniture_Blogs.html">Blogs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Furniture_Gallery.html">Gallery</a> </li>
+                    <li class="nav-item"><a class="nav-link" href="Furniture_Category.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Furniture_About.html">About us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Furniture_Contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <button type="button" class="btn btn-outline-warning fs-4 fw-bold" data-bs-toggle="modal"
+                        data-bs-target="#staticBackdrop">
+                        <i class='bx bx-bell' style='color:#e2ea4b'></i>
+                    </button>
+                    <a class="btn icon-btn fs-4 fw-bold" href="Furniture_Cart.html" role="button"> <i class='bx bx-cart'
+                            style='color:#e0e849'></i></a>
+                    <a class="btn icon-btn fs-4 fw-bold" href="Furniture_Whislist.html" role="button"> <i class='bx bx-heart-circle'
+                            style='color:#e0e84b'></i></a>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link fs-4 fw-bold" href="#"> <img src="images/Brand.jpg" class="rounded-circle"
+                                style="height:45px; width:45px; object-fit:cover;" alt="Profile"></a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="Furniture_Myaccount.html">My Accounts</a></li>
+                            <li><a class="dropdown-item" href="Furniture_Myaccount.html">Personal Information</a></li>
+                            <li><a class="dropdown-item" href="Furniture_Myorder.html">My Order</a></li>
+                            <li><a class="dropdown-item" href="Furniture_Password.html">Password Manager</a></li>
+                            <li><a class="dropdown-item" href="#">Logout</a></li>
+                        </ul>
+                    </li>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+        aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content" style=" background: linear-gradient(135deg, #FFDD55, #FE7C09);">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="staticBackdropLabel">Notification : Dinning Chair</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Style your space, without the wait - new arrivals are in!"Your dream sofa is just a click away."
+                    </p>
+                    <p>"Limited - Time Offer : 20% Off All Living Room Sets!"</p>
+                    <p>"Fresh Designs. Timeless Comfort."</p>
+                    <p>"Back in Stock: Bestselling pieces you've been waiting for."</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <h3 class="text-center mt-5">Categories Our Furnitures</h3>
+    <div class="container my-4">
+        <button class="btn btn-primary" data-bs-toggle="offcanvas" data-bs-target="#filterSidebar">
+            Filter Products
+        </button>
+    </div>
+    <div class="offcanvas offcanvas-start offcanvas-filter" id="filterSidebar">
+
+        <div class="filter-title">Categories</div>
+
+        <div class="accordion" id="filterAccordion">
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#livingRoom">
+                        Living Room Furnitures
+                    </button>
+                </h2>
+                <div id="livingRoom" class="accordion-collapse collapse show">
+                    <div class="accordion-body">
+
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="living" id="c1">
+                            <label for="c1">Teak Coffee Tables</label>
+                        </div>
+
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="living" id="c2">
+                            <label for="c2">Teak Side Tables</label>
+                        </div>
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="living" id="c3">
+                            <label for="c3">Teak TV Units</label>
+                        </div>
+
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="living" id="c4">
+                            <label for="c4">Lounge Chairs</label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#bedroom">
+                        Bedroom Furniture
+                    </button>
+                </h2>
+                <div id="bedroom" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="bed" id="b1">
+                            <label for="b1">Teak Wardrobes</label>
+                        </div>
+
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="bed" id="b2">
+                            <label for="b2">Teak Bedside Tables</label>
+                        </div>
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="bed" id="b3">
+                            <label for="b3">Teak Dressers & Mirrors</label>
+                        </div>
+
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="bed" id="b4">
+                            <label for="b4">Teak Chest of Drawers</label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#dining">
+                        Dining Room Furniture
+                    </button>
+                </h2>
+                <div id="dining" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="dining" id="d1">
+                            <label for="d1">Teak Dining Chairs</label>
+                        </div>
+
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="dining" id="d2">
+                            <label for="d2">Teak Sideboards</label>
+                        </div>
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="dining" id="d3">
+                            <label for="d3">Teak Bar Units & Stools</label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#dining">
+                        Special offer
+                    </button>
+                </h2>
+                <div id="dining" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="dining" id="d1">
+                            <label for="d1">Discount</label>
+                        </div>
+
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="dining" id="d2">
+                            <label for="d2">Last minute-deals</label>
+                        </div>
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="dining" id="d3">
+                            <label for="d3">All-inclusive</label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#dining">
+                        Price Section
+                    </button>
+                </h2>
+                <div id="dining" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="dining" id="d1">
+                            <label for="d1">Low to High</label>
+                        </div>
+
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="dining" id="d2">
+                            <label for="d2">High to Low</label>
+                        </div>
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="dining" id="d3">
+                            <label for="d3">2500 & Below</label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#dining">
+                        Ratings
+                    </button>
+                </h2>
+                <div id="dining" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="dining" id="d1">
+                            <label for="d1">5 Star</label>
+                        </div>
+
+                        <div class="custom-radio mb-2">
+                            <input type="radio" name="dining" id="d2">
+                            <label for="d2">4 star & Above</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container my-5">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card " style="width:350px;border-radius:20px;">
+                    <span class="wishlist-icon">♡</span>
+                    <img src="images/product1.jpg" class="w-50" alt="Product">
+                    <h5 class="fw-bold">Teak Dining Table</h5>
+                    <p class="text-muted">A sleek teak dining table designed for modern homes with a natural
+                        wood finish.</p>
+                    <p class="price">Rs.8000</p>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="shop-btn">Shop now</button>
+                        <div class="d-flex align-items-center gap-2 add-btn">
+                            <p><i class="bi bi-cart3"></i> Add<br> <span class="rating mt-2">★★★★★</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card " style="width:350px;border-radius:20px;">
+                    <span class="wishlist-icon">♡</span>
+                    <img src="images/product3.jpg" class="w-50" alt="Product">
+                    <h5 class="fw-bold">Teak Dressers & Mirrors</h5>
+                    <p class="text-muted">Crafted from solid teak wood, this piece adds timeless charm to
+                        your living room.</p>
+                    <p class="price">Rs.8000</p>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="shop-btn">Shop now</button>
+                        <div class="d-flex align-items-center gap-2 add-btn">
+                            <p><i class="bi bi-cart3"></i> Add<br> <span class="rating mt-2">★★★★★</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card " style="width:350px;border-radius:20px;">
+                    <span class="wishlist-icon">♡</span>
+                    <img src="images/product2.jpg" class="w-50" alt="Product">
+                    <h5 class="fw-bold">Teak Coffee Table</h5>
+                    <p class="text-muted">This coffee table adds natural elegance to your décor and blends
+                        with any setting.</p>
+                    <p class="price">Rs.8000</p>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="shop-btn">Shop now</button>
+                        <div class="d-flex align-items-center gap-2 add-btn">
+                            <p><i class="bi bi-cart3"></i> Add<br> <span class="rating mt-2">★★★★★</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4 my-5">
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card " style="width:350px;border-radius:20px;">
+                    <span class="wishlist-icon">♡</span>
+                    <img src="images/Category3.jpg" class="w-50" alt="Product">
+                    <h5 class="fw-bold">Teak Wardrobes images</h5>
+                    <p class="text-muted">Crafted from solid teak wood, this Wardrobes adds timeless charm to your
+                        living room.</p>
+                    <p class="price">Rs.8000</p>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="shop-btn">Shop now</button>
+                        <div class="d-flex align-items-center gap-2 add-btn">
+                            <p><i class="bi bi-cart3"></i> Add<br> <span class="rating mt-2">★★★★★</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card " style="width:350px;border-radius:20px;">
+                    <span class="wishlist-icon">♡</span>
+                    <img src="images/Category4.jpg" class="w-50" alt="Product">
+                    <h5 class="fw-bold">Teak TV Units</h5>
+                    <p class="text-muted">
+                        Crafted from solid teak wood, this Tv
+                        unit adds timeless charm to your living
+                        room.</p>
+                    <p class="price">Rs.8000</p>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="shop-btn">Shop now</button>
+                        <div class="d-flex align-items-center gap-2 add-btn">
+                            <p><i class="bi bi-cart3"></i> Add<br> <span class="rating mt-2">★★★★★</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card " style="width:350px;border-radius:20px;">
+                    <span class="wishlist-icon">♡</span>
+                    <img src="images/Category5.jpg" class="w-50" alt="Product">
+                    <h5 class="fw-bold">Teak Sideboards</h5>
+                    <p class="text-muted">
+                        Crafted from solid teak wood, this
+                        Sideboards adds timeless charm to
+                        your living room.</p>
+                    <p class="price">Rs.8000</p>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="shop-btn">Shop now</button>
+                        <div class="d-flex align-items-center gap-2 add-btn">
+                            <p><i class="bi bi-cart3"></i> Add<br> <span class="rating mt-2">★★★★★</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4 my-5">
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card " style="width:350px;border-radius:20px;">
+                    <span class="wishlist-icon">♡</span>
+                    <img src="images/Category6.jpg" class="w-50" alt="Product">
+                    <h5 class="fw-bold">Teak Bar Units & Stools</h5>
+                    <p class="text-muted">
+                        Crafted from solid teak wood, this Units
+                        & tools adds timeless charm to your
+                        living room.</p>
+                    <p class="price">Rs.8000</p>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="shop-btn">Shop now</button>
+                        <div class="d-flex align-items-center gap-2 add-btn">
+                            <p><i class="bi bi-cart3"></i> Add<br> <span class="rating mt-2">★★★★★</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card " style="width:350px;border-radius:20px;">
+                    <span class="wishlist-icon">♡</span>
+                    <img src="images/Category7.jpg" class="w-50" alt="Product">
+                    <h5 class="fw-bold">Teak Bedside Tables</h5>
+                    <p class="text-muted">
+                        Crafted from solid teak wood, this
+                        Beside table adds timeless charm to
+                        your living room.</p>
+                    <p class="price">Rs.8000</p>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="shop-btn">Shop now</button>
+                        <div class="d-flex align-items-center gap-2 add-btn">
+                            <p><i class="bi bi-cart3"></i> Add<br> <span class="rating mt-2">★★★★★</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="product-card " style="width:350px;border-radius:20px;">
+                    <span class="wishlist-icon">♡</span>
+                    <img src="images/Category8.jpg" class="w-50" alt="Product">
+                    <h5 class="fw-bold"> Teak Coffee Table</h5>
+                    <p class="text-muted">
+                        Crafted from solid teak wood, this coffee
+                        table adds timeless charm to your living
+                        room.</p>
+                    <p class="price">Rs.8000</p>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="shop-btn">Shop now</button>
+                        <div class="d-flex align-items-center gap-2 add-btn">
+                            <p><i class="bi bi-cart3"></i> Add<br> <span class="rating mt-2">★★★★★</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer py-5 mt-4" style=" background: linear-gradient(135deg, #FFDD55, #FE7C09);">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-2">
+                    <p class="fs-4 fw-bold"><img src="images/home_logo.jpg" class="w-25" alt="iImage"></p>
+                    <p class="fs-4 fw-bold"><img src="images/home_scrn1.jpg" class="w-75" alt="image"></p>
+                </div>
+
+                <div class="col-md-2">
+                    <p class="fw-bold fs-5">About Us</p>
+                    <p class=" fs-6"> Who We Are</p>
+                    <p class=" fs-6">Our Mission</p>
+                    <p class=" fs-6">How it works</p>
+                    <p class=" fs-6">Success Stories</p>
+
+                </div>
+
+                <div class="col-md-2">
+                    <p class="fw-bold fs-5">Quick Links</p>
+                    <p class=" fs-6">Browse</p>
+                    <p class=" fs-6">Products</p>
+                    <p class=" fs-6">Services</p>
+                    <p class=" fs-6">FAQs</p>
+                    <p class=" fs-6">Blog</p>
+                </div>
+
+                <div class="col-md-4">
+                    <p class="fw-bold fs-5">Contact & Social</p>
+                    <p class="fs-6">123 Saik Street, Chennai, TN</p>
+                    <p> +91-7867980-688</p>
+                    <p> furn@furniturecasino.com</p>
+                    <p class="mt-5"> © 2025 Furniture casino. All rights reserved.</p>
+                    <p>Terms & Conditions | Privacy Policy</p>
+
+                </div>
+                <div class="col-md-2">
+                    <p class="fw-bold fs-5">Follow Us On:</p>
+                    <p class="fs-4"><i class='bx bxl-youtube' style='color:#fcfbf8'></i>
+                        <i class='bx bxl-google' style='color:#f9f8f6'></i>
+                        <i class='bx bxl-facebook-circle' style='color:#f5f4f2'></i>
+                        <i class='bx bxl-twitter' style='color:#fbf7f1'></i>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

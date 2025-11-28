@@ -1,0 +1,39 @@
+.offcanvas-filter {
+    background-color: yellow;
+    width: 320px !important;
+    padding: 25px;
+    border-radius: 0 20px 20px 0;
+}
+
+.filter-title {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.accordion-button {
+    background: transparent;
+    box-shadow: none !important;
+    padding-left: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.accordion-item {
+    background: transparent;
+    border: none;
+}
+
+.accordion-body {
+    padding-left: 0;
+}
+
+.custom-radio input[type="radio"] {
+    transform: scale(1.2);
+    accent-color: orange;
+}
+
+.custom-radio label {
+    margin-left: 10px;
+    font-size: 17px;
+}
