@@ -2,17 +2,17 @@ const productData = [
   {
     name: "Tea Coffee Table",
     price: 25000,
-    image: "Myorder1.jpg"
+    image: "Frame1.jpg"
   },
   {
     name: "Tea Coffee Table",
     price: 8000,
-    image: "Myorder2.jpg"
+    image: "Frame2.jpg"
   },
   {
     name: "Tea Coffee Table",
     price: 35000,
-    image: "Myorder3.jpg"
+    image: "Frame3.jpg"
   }
 ];
 const container = document.getElementById("productList");
